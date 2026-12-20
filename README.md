@@ -1,6 +1,6 @@
 # Aether Client
 
-A client mod for Minecraft 1.21.11 on Fabric: 55 built-in mods, profiles, themes, a new main menu and FPS mods that install themselves.
+A client mod for Minecraft 1.21.11 on Fabric: 71 built-in mods, profiles, themes, a new main menu and FPS mods that install themselves.
 
 ## Install
 
@@ -29,6 +29,17 @@ It skips the ones you already have, and does not bring back one you delete. You 
 | G | Fullbright |
 | N | Auto sprint |
 | K | Stopwatch |
+| B | Mark a place, while Waypoints is on |
+
+Every mod can also get its own on/off key on its page in the menu.
+
+## Slow PCs
+
+Open **Aether > Performance** and choose **Low-End PC**. It draws the world at a lower resolution and keeps the HUD sharp.
+
+## Aether icon
+
+Other Aether players you have met get a small Aether icon by their name. To make that work, Aether marks you in an unused part of the skin settings Minecraft sends to the server. No other server is involved. You can switch off showing yours under **Settings** in the Aether menu.
 
 Some servers have rules about mods such as Fullbright, Hitboxes or No Fog, so check before using them there.
 
