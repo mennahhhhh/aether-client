@@ -1,6 +1,6 @@
 # Aether Client
 
-A client mod for Minecraft 1.21.11 on Fabric: 71 built-in mods, profiles, themes, a new main menu and FPS mods that install themselves.
+A client mod for Minecraft 1.21.11 on Fabric: 72 built-in mods, profiles, themes, a new main menu and FPS mods that install themselves.
 
 ## Install
 
@@ -30,8 +30,19 @@ It skips the ones you already have, and does not bring back one you delete. You 
 | N | Auto sprint |
 | K | Stopwatch |
 | B | Mark a place, while Waypoints is on |
+| Y / U | Show the phone / use it with the mouse, while Phone is on |
+| Arrow keys | Next, previous, play and mute Shorts |
 
 Every mod can also get its own on/off key on its page in the menu.
+
+## Phone
+
+Turn on **Phone** in the Aether menu, press Y to show it and U to tap, type, drag or resize it.
+
+- **Shorts** plays YouTube Shorts. It needs Chrome, Edge or Brave, because Aether runs one of them hidden while you watch, with its own separate profile in your game folder.
+- **Claude** is a chat with Anthropic's AI. It needs your own Claude API key. Anthropic charges the key's owner for each message, and accounts are for adults (18+). The key is saved as plain text in the `.aetherclient` folder of your home folder and is only sent to Anthropic, together with your messages. You can delete it on the Phone page in the menu.
+
+Both are off until you turn the phone on. Not an official YouTube or Anthropic product.
 
 ## Slow PCs
 
